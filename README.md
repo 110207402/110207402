@@ -10,6 +10,7 @@ I'm an applied AI / ML engineer who enjoys turning ambiguous business problems i
 
 ## Featured repositories
 
+- [Production RAG Case Study](https://github.com/110207402/production-rag-case-study) — anonymized engineering retrospective covering retrieval design, evaluation integrity, negative experiments, and the path from prototype to a shared production pipeline.
 - [Multilingual Speech AI Evaluation](https://github.com/110207402/multilingual-speech-ai-evaluation) — sanitized, reproducible evaluation code for ASR, PII, diarization, and speaker-role workflows.
 - [Taiwan Food CNN](https://github.com/110207402/taiwan-food-cnn) — image-classification study comparing CNN architectures on 34 Taiwanese food categories.
 - [DanceLight LED AI Chatbot](https://github.com/110207402/DanceLight--LED-AI-Chatbot-and-attribute-searching) — industry capstone for catalog question answering and structured product-attribute search.
