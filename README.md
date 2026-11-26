@@ -1,12 +1,12 @@
 # Hi, I'm Hao-Hsuan Chen (Danny)
 
-I'm an applied AI / ML engineer who enjoys turning ambiguous business problems into measurable, production-ready systems. My work spans information retrieval, RAG, speech AI, NLP, computer vision, and financial workflow automation.
+I build search and speech tools for people working with information that is hard to find or interpret. My recent projects include a regulatory search system, bilingual call transcription and a quote-processing workflow for traders.
 
 ## Selected work
 
-- **Production RAG platform** — primary architect and implementer of a legal-knowledge RAG system that shipped on an enterprise AI platform and was generalized into a shared advanced RAG pipeline. I built the retrieval architecture, evaluation framework, deployment path, and evidence-grounded answer workflow while reporting negative experiments honestly.
-- **Multilingual Speech AI** — evaluated 13 ASR and diarization configurations across approximately 2,800 experiments, reaching 6.54% Mandarin CER, 21.78% Taiwanese Hokkien CER, 94.8% PII recall, 5.95% DER, and 94.6% role accuracy on a synthetic PoC benchmark.
-- **Financial workflow automation** — built local-LLM and Power Automate workflows to turn structured-product quotes from email into reviewable Excel outputs, plus SQL/Python/Tableau monitoring and FX alert tools during a trading-room internship.
+- **Regulatory search** — I led a four-person intern team, built and deployed a compliance search system, and adapted its core for the company's shared RAG pipeline. On the same 100 questions, hybrid search returned a relevant source in the top 20 for 92 questions, up from 77 with dense retrieval alone.
+- **Mandarin and Taiwanese Hokkien speech** — I built a prototype for structured call transcripts and used text-to-speech to test the same lines under different noise conditions. Across five workstreams I ran 4,047 case-level evaluations. In a controlled component test, the personal information detector reached 94.8% recall versus 46.7% for an open-source baseline.
+- **Trading-room automation** — I used an on-premises language model and Power Automate to move structured-product quotes from email into Excel and flag uncertain fields. Processing time fell by 80% in tests. I also built data workflows for trade monitoring and exchange-rate alerts.
 
 ## Featured repositories
 
