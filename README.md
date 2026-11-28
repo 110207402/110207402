@@ -18,4 +18,10 @@ I build search and speech systems. During my internships, I led a team that took
 | [DanceLight catalog search](https://github.com/110207402/DanceLight--LED-AI-Chatbot-and-attribute-searching) | I managed this industry capstone and co-developed its retrieval system. Follow a buyer's order through the [catalog search](https://github.com/110207402/DanceLight--LED-AI-Chatbot-and-attribute-searching/blob/main/examples/order_shortlist.py) to see how a beam-angle requirement changes which fixtures qualify. |
 | [Recognizing 34 Taiwanese dishes](https://github.com/110207402/taiwan-food-cnn) | Compare ConvNeXt-Tiny and ResNet-50 on the same test photographs, then inspect which dishes each model confuses. |
 
+### Contributions to team repositories
+
+- **[Forecasting rain in Taipei](https://github.com/112-2-dataScience/finalproject-group2).** Could yesterday's station readings help predict whether it would rain today? Our team compared three models using 1,869 daily observations. I wrote the [XGBoost model in R](https://github.com/112-2-dataScience/finalproject-group2/commit/455f82bbe629d1f531884572e05cf6fb9d9a4c16) and helped prepare the final report.
+- **[AI CUP document retrieval](https://github.com/2024AICUP-ntuFintech/bm25_reranker).** I implemented a [two-reranker variant](https://github.com/2024AICUP-ntuFintech/bm25_reranker/commit/bfd8db7579d6b61ab34a81267da93c689ab2a7b3) that combined the models' scores to rank candidate documents.
+- **[EchoLearn](https://github.com/Jason9339/EchoLearn).** I added the [speech metrics service](https://github.com/Jason9339/EchoLearn/commit/d81d64cd80207a5e405d67c3a26bc12bccdb1200) that compares a recording with a reference and measures errors in voicing and pitch.
+
 I also built a [Traditional Chinese quiz for exploring finance thesis topics](https://110207402.github.io/finance-quiz/). It runs in the browser and suggests research questions, tools and datasets based on ten choices.
