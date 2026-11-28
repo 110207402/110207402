@@ -1,18 +1,21 @@
 # Hao-Hsuan (Danny) Chen
 
-I build search and speech tools. I’m especially interested in what happens between a promising model result and a system someone can use. The projects below include the evaluation code as well as the engineering decisions.
+I build search and speech systems. During my internships, I led a team that took a compliance search system into production and built software that brought quotes from email into a trader’s spreadsheet. I studied AI applications and risk management at National Chengchi University. Here are some of the engineering and research decisions behind my work.
 
-## Selected projects
+### Search, speech and language models
 
-| Project | What to look at |
+| Project | A question you can investigate |
 | --- | --- |
-| [Production RAG for compliance](https://github.com/110207402/production-rag-case-study) | I led a four-person team that built a compliance search system, then adapted its core for a shared retrieval pipeline. Read why we dropped a paid reranker, or [run the paired ranking example](https://github.com/110207402/production-rag-case-study/blob/main/scripts/compare_rankings.py). |
-| [Mandarin and Taiwanese Hokkien speech evaluation](https://github.com/110207402/multilingual-speech-ai-evaluation) | I used text-to-speech to hold the words constant while changing the recording conditions. The public repository includes [scoring code and synthetic predictions](https://github.com/110207402/multilingual-speech-ai-evaluation/blob/main/examples/synthetic_predictions.jsonl). |
-| [DanceLight catalog search](https://github.com/110207402/DanceLight--LED-AI-Chatbot-and-attribute-searching) | An industry capstone on searching lighting catalogs. The application supports both product questions and searches by specification. |
-| [Taiwan Food CNN](https://github.com/110207402/taiwan-food-cnn) | A comparison of image classifiers on 34 Taiwanese food categories. |
+| [Production RAG for compliance](https://github.com/110207402/production-rag-case-study) | When does a reranker make search worse? I led a four-person intern team and adapted our retrieval system for a shared platform. [Compare two rankings](https://github.com/110207402/production-rag-case-study/blob/main/scripts/compare_rankings.py) or see how [unstable document IDs can distort a benchmark](https://github.com/110207402/production-rag-case-study/blob/main/scripts/label_drift.py). Both public examples use fictional records. |
+| [Mandarin and Taiwanese Hokkien speech evaluation](https://github.com/110207402/multilingual-speech-ai-evaluation) | I used text-to-speech to keep the words fixed while varying the recording conditions. In the [public comparison](https://github.com/110207402/multilingual-speech-ai-evaluation/blob/main/scripts/compare_conditions.py), a single missing character can change “the library is closed” into “the library is open.” |
+| [Automatic-renewal compliance simulation](https://github.com/110207402/Stress-Testing-Automatic-Renewal-Compliance-with-Neuro-Symbolic-LLM-Agents) | In this joint research project, a language model reads a cancellation flow and a rule checks its judgment. Follow how the system distinguishes a support phone number from a *required* call, then rerun the analysis on 600 saved simulation episodes. |
 
-## A small experiment to try
+### Applied data science
 
-[Reorder a library catalog and watch the score change.](https://github.com/110207402/production-rag-case-study/blob/main/scripts/label_drift.py) The fictional search engine returns exactly the same results each time. What changes is how the evaluator identifies the correct source. It’s a short example of a question I ask whenever a score jumps: did the system improve, or did the measurement change?
+| Project | What you can check |
+| --- | --- |
+| [Taiwan equity portfolio backtest](https://github.com/110207402/110207402/tree/main/projects/taiwan-portfolio) | In my course team's backtest, the optimized allocation beat equal weighting on the held-out period. The public reproduction shows how much leverage it used and why a paired bootstrap leaves the apparent advantage uncertain. |
+| [DanceLight catalog search](https://github.com/110207402/DanceLight--LED-AI-Chatbot-and-attribute-searching) | I managed this industry capstone and co-developed its retrieval system. Follow a buyer's order through the [catalog search](https://github.com/110207402/DanceLight--LED-AI-Chatbot-and-attribute-searching/blob/main/examples/order_shortlist.py) to see how a beam-angle requirement changes which fixtures qualify. |
+| [Recognizing 34 Taiwanese dishes](https://github.com/110207402/taiwan-food-cnn) | Compare ConvNeXt-Tiny and ResNet-50 on the same test photographs, then inspect which dishes each model confuses. |
 
-I’ve also built trading-room software that extracts quotes from email, puts them into a trader’s spreadsheet and flags uncertain fields for review. I work primarily with Python, SQL and PyTorch.
+I also built a [Traditional Chinese quiz for exploring finance thesis topics](https://110207402.github.io/finance-quiz/). It runs in the browser and suggests research questions, tools and datasets based on ten choices.
