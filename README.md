@@ -2,14 +2,20 @@
 
 I build search and speech systems. During my internships, I led a team that took a compliance search system into production and built software that brought quotes from email into a trader’s spreadsheet. I studied AI applications and risk management at National Chengchi University. Here are some of the engineering and research decisions behind my work.
 
-### Search, speech and language models
+### Search and speech systems
 
 | Project | A question you can investigate |
 | --- | --- |
 | [Production RAG for compliance](https://github.com/110207402/production-rag-case-study) | When does a reranker make search worse? I led a four-person intern team and adapted our retrieval system for a shared platform. [Compare two rankings](https://github.com/110207402/production-rag-case-study/blob/main/scripts/compare_rankings.py) or see how [unstable document IDs can distort a benchmark](https://github.com/110207402/production-rag-case-study/blob/main/scripts/label_drift.py). Both public examples use fictional records. |
 | [Mandarin and Taiwanese Hokkien speech evaluation](https://github.com/110207402/multilingual-speech-ai-evaluation) | I used text-to-speech to keep the words fixed while varying the recording conditions. In the [public comparison](https://github.com/110207402/multilingual-speech-ai-evaluation/blob/main/scripts/compare_conditions.py), a single missing character can change “the library is closed” into “the library is open.” |
-| [Automatic-renewal compliance simulation](https://github.com/110207402/Stress-Testing-Automatic-Renewal-Compliance-with-Neuro-Symbolic-LLM-Agents) | In this joint research project, a language model reads a cancellation flow and a rule checks its judgment. Follow how the system distinguishes a support phone number from a *required* call, then rerun the analysis on 600 saved simulation episodes. |
-| [Insuring Every Action](https://arxiv.org/abs/2605.25632) (arXiv preprint, 2026) | How much extra risk does an AI agent take by issuing a refund instead of sending it for human approval? The paper estimates that difference and checks whether the remaining risk budget covers it. [Table 1 of *The Irreversibility Budget*](https://arxiv.org/html/2609.00275) compares this approach with other controls on agent actions. |
+
+### Research papers
+
+**[Insuring Every Action](https://arxiv.org/abs/2605.25632)** · Sole author · arXiv preprint, 2026<br>
+I propose pricing each action against a safer alternative and allowing it only when the agent’s risk budget covers the difference. For a large refund, the alternative is to send the request for human approval. Another research team compares this approach with other controls in [Table 1 of *The Irreversibility Budget*](https://arxiv.org/html/2609.00275#S2.T1).
+
+**[Stress-Testing Automatic Renewal Compliance with Neuro-Symbolic LLM Agents](https://github.com/110207402/Stress-Testing-Automatic-Renewal-Compliance-with-Neuro-Symbolic-LLM-Agents)** · Co-first author · Working paper, 2026<br>
+I co-developed the decision model that pairs a language model’s reading of a cancellation process with a rule-based check. The repository shows how the model distinguishes an optional support call from a required one and lets you rerun the analysis on 600 saved simulation episodes.
 
 ### Applied data science
 
