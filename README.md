@@ -1,6 +1,14 @@
 # Hao-Hsuan (Danny) Chen
 
-I build search and speech systems. During my internships, I led a team that took a compliance search system into production and built software that brought quotes from email into a trader’s spreadsheet. I studied AI applications and risk management at National Chengchi University. Here are some of the engineering and research decisions behind my work.
+I build search and speech systems and study how much authority to give AI agents. During my internships, I led a team that took a compliance search system into production and built software that brought quotes from email into a trader’s spreadsheet. I studied AI applications and risk management at National Chengchi University.
+
+### [UNDERWRITER](https://huggingface.co/spaces/dannychen9199/underwriter) · When should an AI agent ask for approval?
+
+I built this Python simulator to demonstrate the method I proposed in [*Insuring Every Action*](https://arxiv.org/abs/2605.25632). A language model proposes refunds. A separate rule calculates how much of the agent’s risk budget to set aside for each one.
+
+**Try the replay.** Lower the risk budget from **&#36;900 to &#36;800**. The two refunds total &#36;620, but together they require &#36;875 in reserves. At the lower budget, the agent can still issue the &#36;120 refund. The &#36;500 request goes to a human reviewer. Replay uses recorded proposals and requires no API key.
+
+[Run the simulation](https://huggingface.co/spaces/dannychen9199/underwriter) · [Inspect the reserve calculation](https://huggingface.co/spaces/dannychen9199/underwriter/blob/main/src/refund_domain.py#L322-L334) · [Trace a decision](https://huggingface.co/spaces/dannychen9199/underwriter/blob/main/src/refund_domain.py#L456-L506)
 
 ### Search and speech systems
 
