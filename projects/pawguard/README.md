@@ -2,6 +2,10 @@
 
 **Can a camera flag an approaching object in time, even when a cloud model is still trying to identify it?**
 
+[![PawGuard · See the walk through their eyes. Play the 75-second English demo.](cover.jpg)](https://110207402.github.io/110207402/pawguard/)
+
+**[▶ Watch the English demo · 1:15](https://110207402.github.io/110207402/pawguard/)** · [Jump to the timing test](https://110207402.github.io/110207402/pawguard/#t=49) · [Captions](https://110207402.github.io/110207402/pawguard/PawGuard_EN.srt) · [Film credits](https://110207402.github.io/110207402/pawguard/credits.txt)
+
 [Run the interactive replay in Colab](https://colab.research.google.com/github/110207402/110207402/blob/main/projects/pawguard/PawGuard.ipynb) · [Read the notebook](PawGuard.ipynb) · [Inspect the decision rules](proximity.py) · [Methods and data](METHODS.md)
 
 When my dog lowers its head on a walk, I can lose sight of whatever caught its attention. I proposed a camera on the harness to cover that blind spot. My first idea was to predict whether the dog intended to pick something up. Then I realized how much the camera itself would miss. It faces the path, leaving the dog's expression and posture largely out of frame.

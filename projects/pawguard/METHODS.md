@@ -2,7 +2,7 @@
 
 [Case study](README.md) · [Local rules](proximity.py) · [Replay and scoring](replay.py) · [Tests](test_replay.py)
 
-The project went through several detector and alert designs. Each experiment below has its own inputs and denominator. All times in the published data are relative to an event or a deadline. No video, audio, image crops, source identifiers, model weights or service responses are included.
+The project went through several detector and alert designs. Each experiment below has its own inputs and denominator. All times in the published data are relative to an event or a deadline. The replay package contains numerical data and code. The [research demo](https://110207402.github.io/110207402/pawguard/) shows annotated excerpts from E01 and E12. [Film credits and source licenses](https://110207402.github.io/110207402/pawguard/credits.txt) cover the footage and animation.
 
 ## 1. When can a camera raise a local alert?
 
