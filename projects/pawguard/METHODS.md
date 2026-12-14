@@ -6,7 +6,7 @@ The project went through several detector and alert designs. Each experiment bel
 
 ## 1. When can a camera raise a local alert?
 
-**September 2026 · v26 · 12 development clips from six EgoPet sources.** Of 14 candidate events, 12 had a visible target at or before the cutoff. A reviewer marked an object-directed endpoint in each clip. The scoring deadline was one second before that endpoint. This is a timing convention. No observation established mouth contact or how much warning a person needs.
+**September 2026 · v26 · 12 development clips from six EgoPet sources.** Of 14 candidate events, 12 had a visible target at or before the cutoff. A reviewer marked an object-directed endpoint in each clip. The scoring deadline was one second before that endpoint.
 
 ### What the original system ran
 
@@ -37,7 +37,7 @@ An earlier tracking experiment had a subtle bug. When an object disappeared and 
 
 **September 2026 · v28 · separate fixed-input experiment.** A different scheduling policy selected 24 inputs per condition from the same 12 clips. Each input went to both providers, once per provider. Multi-frame inputs used two or three crops. The early condition used one crop. Both the timing and the chosen tracks could change, so the comparison cannot isolate the effect of frame count.
 
-[queries.csv](data/queries.csv) pairs 48 inputs with 96 measured completion times. Each row records whether the request contained the target, the remaining milliseconds until the deadline at dispatch and the result for each provider. A match requires both an object category and a visible relation such as lying on the ground or being held. A field without a usable reference earns no credit. A single AI reviewer (Codex) assigned the reference labels before the calls. Independent human review would strengthen this test.
+[queries.csv](data/queries.csv) pairs 48 inputs with 96 measured completion times. Each row records whether the request contained the target, the remaining milliseconds until the deadline at dispatch and the result for each provider. Scoring uses model-generated reference labels fixed before the calls. A match requires agreement on both the object category and its visible relation to the scene, such as lying on the ground or being held. A field without a usable reference earns no credit.
 
 The recorded models were GPT-5.4 mini and Gemini 3.6 Flash. The providers ran in separate batches. Reported latency is client-side completion time across all 24 requests in each condition. The two batches share images and evaluation criteria, but network conditions can differ. Each target match counts at most once per clip. [audit_cloud](replay.py) compares each recorded duration with the time left at the scheduled dispatch. It makes no new API calls.
 
