@@ -1,6 +1,6 @@
 # Hao-Hsuan (Danny) Chen
 
-I build search and speech systems and study how much authority to give AI agents. During my internships, I led a team that took a compliance search system into production and built software that brought quotes from email into a trader’s spreadsheet. I studied AI applications and risk management at National Chengchi University.
+I build search, speech and computer vision systems. I also study how much authority to give AI agents. During my internships, I led a team that took a compliance search system into production and built software that brought quotes from email into a trader’s spreadsheet. I studied AI applications and risk management at National Chengchi University.
 
 ### [UNDERWRITER](https://huggingface.co/spaces/dannychen9199/underwriter) · When should an AI agent ask for approval?
 
@@ -10,11 +10,12 @@ I built this Python simulator to demonstrate the method I proposed in [*Insuring
 
 [Run the simulation](https://huggingface.co/spaces/dannychen9199/underwriter) · [Inspect the reserve calculation](https://huggingface.co/spaces/dannychen9199/underwriter/blob/main/src/refund_domain.py#L322-L334) · [Trace a decision](https://huggingface.co/spaces/dannychen9199/underwriter/blob/main/src/refund_domain.py#L456-L506)
 
-### Search and speech systems
+### Search, speech and computer vision
 
 | Project | A question you can investigate |
 | --- | --- |
 | [Production RAG for compliance](https://github.com/110207402/production-rag-case-study) | When does a reranker make search worse? I led a four-person intern team and adapted our retrieval system for a shared platform. [Compare two rankings](https://github.com/110207402/production-rag-case-study/blob/main/scripts/compare_rankings.py) or see how [unstable document IDs can distort a benchmark](https://github.com/110207402/production-rag-case-study/blob/main/scripts/label_drift.py). Both public examples use fictional records. |
+| [PawGuard · Computer vision for dog walks](https://github.com/110207402/110207402/tree/main/projects/pawguard) | Can a harness camera flag an approaching object before a cloud model can name it? I built a prototype that separates local alerts from visual recognition. [Explore tracks from 12 clips in Colab](https://colab.research.google.com/github/110207402/110207402/blob/main/projects/pawguard/PawGuard.ipynb) and change the threshold to see when an alert disappears. |
 | [Mandarin and Taiwanese Hokkien speech evaluation](https://github.com/110207402/multilingual-speech-ai-evaluation) | I used text-to-speech to keep the words fixed while varying the recording conditions. In the [public comparison](https://github.com/110207402/multilingual-speech-ai-evaluation/blob/main/scripts/compare_conditions.py), a single missing character can change “the library is closed” into “the library is open.” |
 
 ### Research papers
