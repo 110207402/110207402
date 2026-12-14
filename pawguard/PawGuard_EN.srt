@@ -1,0 +1,95 @@
+1
+00:00:01,060 --> 00:00:04,022
+When my dog stops to sniff something on a walk,
+
+2
+00:00:04,660 --> 00:00:07,532
+I can’t always see what’s right under that nose.
+
+3
+00:00:09,480 --> 00:00:11,516
+What if I could see it from here?
+
+4
+00:00:12,790 --> 00:00:14,323
+Meet PawGuard.
+
+5
+00:00:14,760 --> 00:00:17,560
+It starts with a camera on your dog’s harness.
+
+6
+00:00:19,260 --> 00:00:21,290
+Here’s the view from a real walk.
+
+7
+00:00:21,290 --> 00:00:22,596
+Watch the bottle.
+
+8
+00:00:23,290 --> 00:00:26,940
+PawGuard tracks the bottle as it grows larger in the frame.
+
+9
+00:00:27,830 --> 00:00:30,620
+Two readings above the growth threshold, inside this zone,
+
+10
+00:00:30,620 --> 00:00:32,616
+trigger a local alert.
+
+11
+00:00:34,010 --> 00:00:35,910
+At the same time, PawGuard picks
+
+12
+00:00:35,910 --> 00:00:38,328
+up to three views of the same object.
+
+13
+00:00:39,050 --> 00:00:40,740
+A vision-language model checks
+
+14
+00:00:40,740 --> 00:00:43,257
+whether the bottle is lying on the ground.
+
+15
+00:00:43,930 --> 00:00:45,840
+But the local alert can go out
+
+16
+00:00:45,840 --> 00:00:47,671
+without waiting for that answer.
+
+17
+00:00:49,270 --> 00:00:52,215
+In this second clip, watch which happens first.
+
+18
+00:00:53,150 --> 00:00:55,600
+The alert fired 300 milliseconds
+
+19
+00:00:55,600 --> 00:00:58,326
+before the images were even ready to send.
+
+20
+00:00:59,100 --> 00:01:00,750
+In five of the 12 clips,
+
+21
+00:01:00,750 --> 00:01:03,314
+the target triggered an alert by the deadline.
+
+22
+00:01:04,420 --> 00:01:07,554
+Imagine getting a quiet nudge right on your phone.
+
+23
+00:01:09,060 --> 00:01:10,790
+A moment to look down.
+
+24
+00:01:11,810 --> 00:01:13,726
+See the walk through their eyes.

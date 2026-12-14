@@ -1,0 +1,42 @@
+PawGuard
+See the walk through their eyes.
+English research demo  •  75 seconds  •  Hao-Hsuan Chen
+
+A research prototype and a proposed harness camera. The dog, camera and phone scenes are visualizations. The two recorded replays come from an offline study. The phone notification illustrates the proposed user experience.
+
+REPLAYS AND MEASUREMENTS
+
+E01 shows a bottle from the EgoPet footage. The overlays use recorded detections. The growth calculation compares the linear scale of the detected box with its recent median. In this clip the two readings above the 10% threshold are 17.5% and 10.8%. The three enlarged views are editorial crops from the selected frames. The rigid container and ground labels come from a separate fixed-input model test.
+
+E12 shows an independent local alert at −1.4 s. The frame set for a cloud query was ready at −1.1 s. The 300 ms difference is specific to this replay. It measures the gap between these events, not a network round trip or an end-to-end product latency.
+
+Across 12 development clips from six sources, the tracked target triggered a local alert at least one second before the annotated endpoint in five clips. A local alert indicates apparent growth in the designated region of the frame. It does not establish a dog's intent or a physical distance.
+
+Project and reproducible replay
+https://github.com/110207402/110207402/tree/main/projects/pawguard
+
+CHARACTER AND RIG
+
+Autumn character — Blender Studio / Blender Foundation
+https://studio.blender.org/characters/autumn/v1/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The production adapts the pose, animation, scene, lighting and accessories. The character page requests the following credit.
+Einar Rig © Blender Foundation | studio.blender.org
+
+RESEARCH FOOTAGE
+
+EgoPet: Egomotion and Interaction Data from an Animal’s Perspective
+Amir Bar, Arya Bakhtiar, Danny Tran, Antonio Loquercio, Jathushan Rajasegaran, Yann LeCun, Amir Globerson and Trevor Darrell
+https://www.amirbar.net/egopet/
+https://huggingface.co/datasets/amirbar1/egopet
+Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+Selected frames were cropped, retimed and annotated for this research demonstration. The dataset also specifies noncommercial research use. The credited materials are provided as is, without warranties. No endorsement is implied.
+
+PRODUCTION
+
+The edit uses the original PawGuard 3D renders, new English motion graphics, a custom score and synthesized sound effects. English narration was generated locally with Kokoro v1.0 using sherpa-onnx.
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/k2-fsa/sherpa-onnx
+
